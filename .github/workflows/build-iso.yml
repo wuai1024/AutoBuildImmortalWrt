@@ -99,6 +99,7 @@ jobs:
       - name: ✅ 上传固件到 artifact (for ISO generation)
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: firmware-img
           path: |
             *.img.gz
